@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+*.pcap
+*.pcapng
+pcaps/*
+!pcaps/.gitkeep
+farm/server/flags.sqlite
+forcad/docker_volumes/
+*.log
+.DS_Store
+Thumbs.db
